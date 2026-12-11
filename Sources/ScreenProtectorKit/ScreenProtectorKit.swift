@@ -28,6 +28,13 @@ public class ScreenProtectorKit {
     public init(window: UIWindow?) {
         self.window = window
     }
+
+    public func updateWindow(_ window: UIWindow?) {
+        guard let window = window else { return }
+
+        self.window = window
+        configurePreventionScreenshot()
+    }
     
     //  How to used:
     //
